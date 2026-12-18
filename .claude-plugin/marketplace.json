@@ -1,0 +1,11 @@
+{
+  "name": "outcome-driven-dev",
+  "owner": { "name": "outcome-driven-dev contributors" },
+  "plugins": [
+    {
+      "name": "outcome-driven-dev",
+      "source": "./",
+      "description": "Outcome-driven development skills, agents and rules for Claude Code."
+    }
+  ]
+}

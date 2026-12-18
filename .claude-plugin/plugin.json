@@ -1,0 +1,6 @@
+{
+  "name": "outcome-driven-dev",
+  "version": "0.1.0",
+  "description": "Outcome-driven development for AI-assisted teams: RFC, phase spec, outcome table, one pull request per outcome, verification ladder, independent review.",
+  "keywords": ["process", "rfc", "spec", "outcomes", "pull-requests", "agents"]
+}
